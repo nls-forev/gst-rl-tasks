@@ -22,6 +22,8 @@ Each `instruction.md` states every rule the task uses, so the task is self-conta
 
 In Harbor containers, the reference solution scores 1.0 and a do-nothing agent scores 0.0 on all three tasks.
 
+**Difficulty, measured honestly.** With Harbor's `terminus-2` agent, DeepSeek V4.1 Flash solved each task in 3 of 3 attempts. Because every rule is spelled out in the instruction, these are calibration samples that show the grading method, not training-grade difficulty. Harder variants (rules not spelled out, messy exports, longer close workflows) are being built against a 2 to 70 percent pass band.
+
 How it is measured (`robustness_t1.py`, `robustness.py`, `robustness_t3.py`):
 - **Rule-error mutants.** The reference solution is copied and one legal rule is broken, for example applying the time bar too early, reversing in the wrong month, claiming blocked credits or skipping GSTIN validation. The checker must fail every mutant.
 - **Gaming attempts.** Outputs that try to score without doing the work: no file, an empty object, zeros, amounts as strings, correct totals with empty lists, padded or duplicated rows, every invoice in every list.
