@@ -1,0 +1,40 @@
+entry_id,date,description,amount,check_no
+GL-103,2026-10-17,Customer receipt 928,4701.26,
+GL-122,2026-10-22,Check 1048 Office Hub,-2120.82,1048
+GL-111,2026-10-19,Customer receipt 831,7707.90,
+GL-112,2026-10-21,Customer receipt 304,3212.04,
+GL-115,2026-10-09,Check 1041 Office Hub,-4584.24,1041
+GL-131,2026-10-12,Check 1057 Twin Co A,-1200.00,1057
+GL-123,2026-10-11,Check 1049 Acme Parts,-5789.85,1049
+GL-118,2026-10-03,Check 1044 Acme Parts,-5106.76,1044
+GL-116,2026-10-01,Check 1042 Acme Parts,-3444.38,1042
+GL-133,2026-10-14,Check 1059 Metro Repairs,-1250.00,1059
+GL-124,2026-10-05,Check 1050 Lumen Freight,-4286.04,1050
+GL-134,2026-10-18,Customer receipt 812,3450.00,
+GL-129,2026-10-03,Check 1055 Pine Tools,-640.00,1055
+GL-117,2026-10-13,Check 1043 Acme Parts,-5102.51,1043
+GL-136,2026-10-31,Customer receipt 940,6125.40,
+GL-137,2026-10-20,Customer receipt 615,980.00,
+GL-105,2026-10-18,Customer receipt 949,7439.09,
+GL-102,2026-10-17,Customer receipt 494,7811.37,
+GL-104,2026-10-04,Customer receipt 445,4462.06,
+GL-130,2026-10-04,Check 1056 Quill Media,-640.00,1056
+GL-121,2026-10-14,Check 1047 Acme Parts,-3462.51,1047
+GL-120,2026-10-16,Check 1046 Delta Rent,-5885.10,1046
+GL-113,2026-10-03,Customer receipt 584,4550.11,
+GL-106,2026-10-20,Customer receipt 763,8853.99,
+GL-107,2026-10-24,Customer receipt 461,5847.61,
+GL-132,2026-10-12,Check 1058 Twin Co B,-1200.00,1058
+GL-110,2026-10-01,Customer receipt 634,7180.49,
+GL-119,2026-10-07,Check 1045 Lumen Freight,-5573.20,1045
+GL-135,2026-10-18,Customer receipt 812,3450.00,
+GL-128,2026-10-27,Check 1054 Late Vendor,-2310.00,1054
+GL-139,2026-10-11,Customer receipt 502,2222.22,
+GL-101,2026-10-15,Customer receipt 776,7899.09,
+GL-114,2026-10-18,Customer receipt 385,8964.67,
+GL-138,2026-10-07,Customer receipt 501,2222.22,
+GL-126,2026-10-22,Check 1052 Lumen Freight,-2767.44,1052
+GL-108,2026-10-01,Customer receipt 364,7619.95,
+GL-125,2026-10-02,Check 1051 Delta Rent,-4812.58,1051
+GL-127,2026-10-10,Check 1053 Boundary Supplies,-777.70,1053
+GL-109,2026-10-02,Customer receipt 547,2359.71,
